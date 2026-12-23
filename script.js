@@ -1,4 +1,4 @@
-const DOWNLOAD_URL = "https://github.com/lerxmahdi/allay-privacy/releases/download/v1.0.0/AllaySetup_1_0_0.exe";
+const DOWNLOAD_URL = "https://github.com/Lerx17/allay-privacy/releases/download/v1.0.0/AllaySetup_1.0.0.exe";
 document.documentElement.classList.add("js");
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;

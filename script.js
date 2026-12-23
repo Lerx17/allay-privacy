@@ -1,5 +1,5 @@
 // Paste your final installer link between the quotes.
-const DOWNLOAD_URL = "https://github.com/lerxmahdi/allay-privacy/releases/download/v1.0.0/AllaySetup_1_0_0.exe";
+const DOWNLOAD_URL = "https://github.com/lerxmahdi/allay-privacy/releases/download/v1.0.0/AllaySetup_1.0.0.exe";
 
 document.documentElement.classList.add("js");
 const $ = s => document.querySelector(s);
